@@ -1,11 +1,16 @@
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
+import Header from "./_components/Header";
+import Hero from "./_components/Hero";
 
 export default function Home() {
   return (
-    <div>
-      <h1 className="text-2xl">Welcome to the Home page!</h1>
-      <Button>Subscribe</Button>
+    <div className="flex flex-col items-center">
+      {/* Header/Navbar Component*/}
+      <Header />
+
+      {/* Hero component */}
+      <Hero />
     </div>
   );
 }
